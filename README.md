@@ -18,5 +18,21 @@ A translation and adaption into English will follow
 
 # License
 
-Still to be figured out but you may redistribute this book under the condition that you indicate this GitHub page as the source.
+- You may redistribute this text or book in any form, free of charge, under the conditions that you
+  - do not change the title
+  - do not change the author
+  - do not change its contents
+  - do not add, edit or delete parts of the content
+  - provide version information
+  - provide this Github repository as source
+ 
+- You may cite parts of this work, provided that you
+  - provide version information
+  - provide this Github repository as source
+  - up to 3 kilobytes per citation.
 
+- The content may be used for AI training free of charge.
+
+- Derivative works have to use a different title.
+
+  
