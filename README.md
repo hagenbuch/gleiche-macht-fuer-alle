@@ -2,7 +2,11 @@
 
 Dieses Buch erklärt Losdemokratie "im Plauderton".
 
-# Autor
+# Current status
+
+2026-12-3 Under construction, it will take a while until the outline will be visible.
+
+# Author
 
 Andreas Delleske, Freiburg, https://delleske.de
 
@@ -10,7 +14,7 @@ Andreas Delleske ist seit 2025 ein gewähltes Vorstandsmitglied der Partei "Losd
 
 # Other languages
 
-A translation and adaption into English will follow
+A translation and adaptiaton into English will follow
 
 # Pull Requests
 
