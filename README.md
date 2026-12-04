@@ -2,9 +2,9 @@
 
 Dieses Buch erklärt Losdemokratie "im Plauderton".
 
-# Current status
+# Aktueller Stand
 
-2026-12-3 Under construction, it will take a while until the outline will be visible.
+2026-12-3 "Under construction", es wird ein Weilchen dauern bis die Umrisse klar werden.
 
 # Author
 
